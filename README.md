@@ -19,7 +19,7 @@ I bring an operations and process-improvement mindset to applied AI. I design pr
 
 | Project | What it does |
 | :--- | :--- |
-| **AI QA & Fix Framework** — *Release candidate; public release pending* | Reusable Claude Code agents for evidence-based defect reporting, controlled fixes, automated tests and human approval. Live-model and end-to-end validation are still pending. |
+| [**AI QA & Fix Framework**](https://github.com/hodaya73-prog/AI-QA-Fix-Framework) — *Release Candidate* | Reusable Claude Code agents for evidence-based defect reporting, controlled fixes, automated tests and human approval. Live-model and end-to-end validation are still pending. |
 | [Bakery Copilot](https://github.com/hodaya73-prog/bakery-copilot-hodaya) | Course-based AI assistant prototype for sales questions, supplier invoice intake and automated morning digests. **Python · FastAPI · Claude · PostgreSQL** |
 | [Customer Retention Dashboard](https://github.com/hodaya73-prog/Customer-Success-DB) | Bilingual dashboard for monitoring customer satisfaction, retention risks and service activity, with sample data and optional Airtable integration. [Live demo](https://hodaya73-prog.github.io/Customer-Success-DB/) |
 | [HR Onboarding Dashboard](https://github.com/hodaya73-prog/Onboarding) | A structured 90-day onboarding tracker for HR teams, with stage progress, task status, filters and Airtable integration. **React · TypeScript · Airtable** |
