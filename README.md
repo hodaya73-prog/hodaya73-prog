@@ -19,7 +19,7 @@ I bring an operations and process-improvement mindset to applied AI. I design pr
 
 | Project | What it does |
 | :--- | :--- |
-| [**AI QA & Fix Framework**](https://github.com/hodaya73-prog/AI-QA-Fix-Framework) — *Release Candidate* | Reusable Claude Code agents for evidence-based defect reporting, controlled fixes, automated tests and human approval. Live-model and end-to-end validation are still pending. |
+| [**AI QA & Fix Framework**](https://github.com/hodaya73-prog/AI-QA-Fix-Framework) — *Release Candidate* | Reusable Claude Code agents for evidence-based defect reporting, controlled fixes, automated tests and human approval. Live-model and end-to-end validation are still pending. [Demo video (MP4)](https://github.com/hodaya73-prog/AI-QA-Fix-Framework/releases/tag/demo-video-v1) |
 | [**AI Content Creation Agent**](https://github.com/hodaya73-prog/AI-Content-Creation-Agent) — *Portfolio case study* | Brand-aware content and image creation, email-trigger design, AI quality review and editable social media visuals. Prototype; live deployment pending. |
 | [**AI Personal Habit Coach**](https://github.com/hodaya73-prog/AI-Personal-Habit-Coach) — *Automation case study* | Make-powered habit check-ins, weekly aggregation, AI coaching feedback and email summaries. Includes a synthetic-data browser demonstration. |
 | [Bakery Copilot](https://github.com/hodaya73-prog/bakery-copilot-hodaya) | Course-based AI assistant prototype for sales questions, supplier invoice intake and automated morning digests. **Python · FastAPI · Claude · PostgreSQL** |
